@@ -1,0 +1,188 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.2">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="zh-CN"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"&gt;</p>
+<p class="p1">&lt;title&gt;洗头&lt;/title&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;!-- PWA --&gt;</p>
+<p class="p1">&lt;link rel="manifest" href="manifest.json"&gt;</p>
+<p class="p1">&lt;meta name="theme-color" content="#f2f2f7"&gt;</p>
+<p class="p1">&lt;meta name="apple-mobile-web-app-capable" content="yes"&gt;</p>
+<p class="p1">&lt;meta name="apple-mobile-web-app-status-bar-style" content="default"&gt;</p>
+<p class="p1">&lt;meta name="apple-mobile-web-app-title" content="洗头"&gt;</p>
+<p class="p1">&lt;link rel="apple-touch-icon" href="icon.png"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1">:root {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>--bg: #f2f2f7;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>--card: #ffffff;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>--primary: #007aff;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>--secondary: #8e8e93;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>--text: #1c1c1e;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>--green: #34c759;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">* {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>box-sizing: border-box;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-family: -apple-system, BlinkMacSystemFont,</p>
+<p class="p1"><span class="Apple-converted-space">               </span>"SF Pro Text", "PingFang SC";</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">body {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: var(--bg);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: var(--text);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.header {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 24px 20px 12px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.header h1 {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 32px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-weight: 700;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.container {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 0 16px 32px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.card {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: var(--card);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-bottom: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>box-shadow: 0 4px 12px rgba(0,0,0,0.04);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.big-number {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 48px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-weight: 700;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.sub {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: var(--secondary);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 14px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.button {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: var(--primary);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 17px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-weight: 600;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.list .item {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 12px 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-bottom: 1px solid #e5e5ea;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.badge {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: var(--green);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-weight: 600;</p>
+<p class="p1">}</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;h1&gt;洗头&lt;/h1&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="container"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="sub"&gt;距离上次洗头&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="big-number" id="days"&gt;0 天&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="sub" id="lastTime"&gt;尚未记录&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button class="button" onclick="addRecord()"&gt;今天洗头了&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="sub"&gt;历史记录&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="list" id="list"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1">const KEY = "wash_records";</p>
+<p class="p2"><br></p>
+<p class="p1">function load() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>return JSON.parse(localStorage.getItem(KEY) || "[]");</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function save(d) {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>localStorage.setItem(KEY, JSON.stringify(d));</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function fmt(d) {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>return d.toLocaleDateString("zh-CN", { month:"long", day:"numeric", weekday:"short" });</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function render() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const data = load();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const list = document.getElementById("list");</p>
+<p class="p1"><span class="Apple-converted-space">  </span>list.innerHTML = "";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (!data.length) return;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>const last = new Date(data[0]);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const diff = Math.floor((Date.now() - last) / 86400000);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById("days").innerText = diff + " 天";</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById("lastTime").innerText = "上次：" + fmt(last);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>data.forEach((d,i)=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const div = document.createElement("div");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>div.className = "item";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>div.innerHTML = `&lt;span&gt;${fmt(new Date(d))}&lt;/span&gt;${i===0?'&lt;span class="badge"&gt;最新&lt;/span&gt;':''}`;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>list.appendChild(div);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function addRecord() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const data = load();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>data.unshift(new Date().toISOString());</p>
+<p class="p1"><span class="Apple-converted-space">  </span>save(data);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>render();</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">render();</p>
+<p class="p2"><br></p>
+<p class="p1">// 注册 Service Worker</p>
+<p class="p1">if ("serviceWorker" in navigator) {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>navigator.serviceWorker.register("sw.js");</p>
+<p class="p1">}</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
